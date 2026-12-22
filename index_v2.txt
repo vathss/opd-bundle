@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Indian OPD Prescribing Bundle — 4 Clinical PDFs (321 Pages) + 3 Free Bonuses | ₹99</title>
+  <meta name="description" content="Complete 4-Book Indian OPD Digital Study Bundle (321 clickable offline PDF pages): Top 200 Indian OPD Drugs + 50 NMC Prescriptions + 25 Pediatric Syrup Charts + Lab, ECG & Chest X-Ray Guide. Only ₹99." />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --em-950: #061A1E;
+      --em-900: #0A282E;
+      --em-800: #113C43;
+      --em-accent: #0B8770;
+      --em-bright: #10B981;
+      --em-bg: #ECFDF5;
+      --gold-400: #F5CE6B;
+      --gold-500: #D8A638;
+      --gold-600: #A87A1E;
+      --ivory: #FAF8F3;
+      --white: #FFFFFF;
+      --ink: #0F1F24;
+      --muted: #475E64;
+      --border: #DFEAE7;
+      --radius: 16px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      max-width: 100%;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+      background: var(--ivory);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body { padding-bottom: 88px; }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* 1. Sticky Top Urgency Bar */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--em-950);
+      color: #FEF3C7;
+      border-bottom: 1px solid rgba(216, 166, 56, 0.35);
+    }
+    .top-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 16px;
+      max-width: 1120px;
+      margin: 0 auto;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .top-bar-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #34D399;
+      flex-shrink: 0;
+      box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.22);
+    }
+    .timer-pill {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 800;
+      font-size: 13px;
+      color: var(--gold-400);
+      background: rgba(216, 166, 56, 0.16);
+      border: 1px solid rgba(216, 166, 56, 0.45);
+      padding: 3px 9px;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+
+    /* 2. Clean White Header */
+    .site-header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 16px;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 2px solid var(--gold-500);
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+    .brand-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 800;
+      font-size: 17px;
+      color: var(--em-900);
+      line-height: 1.15;
+      white-space: nowrap;
+    }
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, #F6CF65 0%, #CFA030 100%);
+      color: var(--em-950);
+      font-weight: 800;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(207, 160, 48, 0.30);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .btn-gold:active { transform: scale(0.98); }
+    .btn-gold:hover { filter: brightness(1.06); }
+    .header-cta {
+      padding: 9px 15px;
+      font-size: 13px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* 3. Balanced, High-Impact Hero (Banner-First on Mobile, Big Showcase Right on Desktop) */
+    .hero {
+      background: linear-gradient(165deg, var(--em-950) 0%, var(--em-900) 58%, var(--em-800) 100%);
+      color: var(--white);
+      padding: 20px 0 34px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      align-items: center;
+    }
+    .hero-media-col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .hero-media {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid rgba(245, 206, 107, 0.58);
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.42);
+      background: #051619;
+    }
+    .hero-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .hero-badges-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .hero-mini-stat {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(245, 206, 107, 0.24);
+      border-radius: 12px;
+      padding: 9px 6px;
+      text-align: center;
+    }
+    .hero-mini-stat strong {
+      display: block;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--gold-400);
+      line-height: 1.15;
+    }
+    .hero-mini-stat span {
+      font-size: 11px;
+      color: #CBE0DC;
+      font-weight: 500;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--gold-400);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(245, 206, 107, 0.42);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 11px;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 27px;
+      line-height: 1.18;
+      margin: 0 0 11px;
+      font-weight: 800;
+      color: var(--white);
+    }
+    .hero h1 span { color: var(--gold-400); }
+    .hero-desc {
+      margin: 0 0 16px;
+      color: #CBE0DC;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+    .hero-desc strong { color: var(--white); }
+
+    .price-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(245, 206, 107, 0.28);
+      border-radius: 16px;
+      padding: 15px 16px;
+    }
+    .price-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .price-left {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .price-now {
+      font-size: 34px;
+      font-weight: 800;
+      color: var(--gold-400);
+      line-height: 1;
+    }
+    .price-old {
+      font-size: 16px;
+      color: #96B5AF;
+      text-decoration: line-through;
+    }
+    .save-badge {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #6EE7B7;
+      background: rgba(16, 185, 129, 0.18);
+      border: 1px solid rgba(52, 211, 153, 0.38);
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+    .hero-cta-btn {
+      width: 100%;
+      padding: 14px 18px;
+      font-size: 15.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 14px;
+      margin-top: 11px;
+      font-size: 12px;
+      color: #DFF2EE;
+      font-weight: 500;
+    }
+
+    /* Sections */
+    .section { padding: 44px 0; }
+    .section-white {
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .section-dark {
+      background: var(--em-900);
+      color: var(--white);
+    }
+    .section-head {
+      text-align: center;
+      max-width: 660px;
+      margin: 0 auto 26px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-600);
+      margin-bottom: 6px;
+    }
+    .section-dark .eyebrow { color: var(--gold-400); }
+    .section-head h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 25px;
+      line-height: 1.24;
+      margin: 0 0 8px;
+      color: var(--em-900);
+    }
+    .section-dark .section-head h2 { color: var(--white); }
+    .section-head p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+    .section-dark .section-head p { color: #CBE0DC; }
+
+    /* 4. Scannable 8-Module Clinical Library Grid */
+    .folder-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .folder-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      box-shadow: 0 2px 8px rgba(10, 40, 46, 0.04);
+    }
+    .folder-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      background: #E9F6F2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+    .folder-body { min-width: 0; flex: 1; }
+    .folder-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 3px;
+    }
+    .folder-title {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--em-900);
+      margin: 0;
+    }
+    .folder-count {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--em-accent);
+      background: var(--em-bg);
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .folder-desc {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* 5. 3 Free Clinical Bonuses Section with Dedicated Hero Banner */
+    .bonus-banner {
+      max-width: 820px;
+      margin: 0 auto 24px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid rgba(245, 206, 107, 0.55);
+      box-shadow: 0 18px 38px rgba(0, 0, 0, 0.35);
+    }
+    .bonus-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    .bonus-card {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(245, 206, 107, 0.35);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .bonus-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .bonus-tag {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--gold-400);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .bonus-free {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #6EE7B7;
+      background: rgba(16, 185, 129, 0.18);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .bonus-card h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--white);
+    }
+    .bonus-card p {
+      margin: 0;
+      font-size: 14px;
+      color: #CBE0DC;
+      line-height: 1.55;
+    }
+
+    /* 6. Interactive Swipeable Syllabus Tabs */
+    .tabs-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .tabs-bar::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      flex: 0 0 auto;
+      background: var(--white);
+      border: 1px solid var(--border);
+      color: var(--em-900);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .tab-btn.active {
+      background: var(--em-900);
+      color: var(--gold-400);
+      border-color: var(--em-900);
+    }
+    .tab-panel {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 4px 16px rgba(10, 40, 46, 0.05);
+    }
+    .tab-panel h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20px;
+      color: var(--em-900);
+      margin: 0 0 6px;
+    }
+    .tab-panel p {
+      margin: 0 0 14px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .chip {
+      background: #F1F8F6;
+      border: 1px solid #D3E7E2;
+      color: var(--em-900);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 10px;
+    }
+
+    /* 7. Tap-to-Zoom Real Inside Page Previews */
+    .preview-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .preview-card {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: zoom-in;
+      box-shadow: 0 6px 18px rgba(10, 40, 46, 0.06);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .preview-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--em-accent);
+    }
+    .preview-card img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: top;
+      border-bottom: 1px solid var(--border);
+    }
+    .preview-cap {
+      padding: 10px 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--em-900);
+      text-align: center;
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: rgba(6, 26, 30, 0.90);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-inner {
+      position: relative;
+      max-width: 560px;
+      width: 100%;
+      max-height: 90vh;
+      background: #fff;
+      border-radius: 14px;
+      overflow: auto;
+      border: 2px solid var(--gold-400);
+    }
+    .lightbox-close {
+      position: sticky;
+      top: 8px;
+      float: right;
+      margin: 8px 8px 0 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--em-950);
+      color: #fff;
+      font-size: 20px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+    }
+
+    /* 8. 3 Simple Steps (How It Works) */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    .step-card {
+      background: var(--ivory);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .step-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--em-900);
+      color: var(--gold-400);
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .step-card h3 {
+      margin: 0 0 4px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--em-900);
+    }
+    .step-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* 9. Clean FAQ Accordion + Final CTA */
+    .faq-list {
+      max-width: 740px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .faq-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--em-900);
+    }
+    .faq-plus {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--gold-600);
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+    .faq-item.open .faq-plus { transform: rotate(45deg); }
+    .faq-a {
+      display: none;
+      padding: 0 16px 16px;
+      font-size: 14.5px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .faq-item.open .faq-a { display: block; }
+
+    .final-cta {
+      background: linear-gradient(160deg, var(--em-950) 0%, var(--em-900) 100%);
+      color: var(--white);
+      border-radius: 20px;
+      padding: 30px 20px;
+      text-align: center;
+      border: 1.5px solid rgba(245, 206, 107, 0.5);
+      margin-top: 32px;
+    }
+    .final-cta h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 24px;
+      margin: 0 0 10px;
+      line-height: 1.25;
+    }
+    .final-cta p {
+      margin: 0 auto 20px;
+      max-width: 520px;
+      color: #CBE0DC;
+      font-size: 14.5px;
+    }
+    .final-cta-btn {
+      padding: 15px 28px;
+      font-size: 16px;
+      width: 100%;
+      max-width: 380px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--em-950);
+      color: #9AB8B3;
+      padding: 28px 16px;
+      text-align: center;
+      font-size: 12.5px;
+      line-height: 1.65;
+    }
+    .site-footer a { color: var(--gold-400); text-decoration: underline; }
+
+    /* Sticky Bottom Bar (Matches legal-drafts cleanly!) */
+    .sticky-bottom {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 45;
+      background: rgba(255, 255, 255, 0.98);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -6px 24px rgba(10, 40, 46, 0.12);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    }
+    .sticky-bottom-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .sticky-price {
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+    }
+    .sticky-now {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--em-900);
+      line-height: 1;
+    }
+    .sticky-old {
+      font-size: 13px;
+      color: #94A3B8;
+      text-decoration: line-through;
+    }
+    .sticky-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .sticky-btn {
+      padding: 12px 22px;
+      font-size: 15px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Social Proof Toast (Matches legal-drafts!) */
+    .toast {
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      bottom: calc(92px + env(safe-area-inset-bottom));
+      z-index: 44;
+      background: rgba(255, 255, 255, 0.98);
+      border: 1px solid rgba(216, 166, 56, 0.55);
+      border-radius: 14px;
+      box-shadow: 0 12px 28px rgba(10, 40, 46, 0.18);
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      max-width: 345px;
+      transition: transform 0.35s ease, opacity 0.35s ease;
+    }
+    .toast.hidden-toast {
+      opacity: 0;
+      transform: translateY(16px);
+      pointer-events: none;
+    }
+    .toast-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--em-900);
+      color: var(--gold-400);
+      font-weight: 800;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .toast-info { min-width: 0; flex: 1; line-height: 1.3; }
+    .toast-buyer { font-size: 12.5px; font-weight: 700; color: var(--em-900); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .toast-meta { font-size: 11px; color: var(--em-accent); font-weight: 600; }
+    .toast-close { font-size: 18px; color: #94A3B8; padding: 2px 6px; line-height: 1; }
+
+    /* Status notice toast when SuperProfile link isn't connected yet */
+    .notice-toast {
+      position: fixed;
+      left: 50%;
+      bottom: 92px;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--em-950);
+      color: #fff;
+      border: 1.5px solid var(--gold-400);
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 100;
+      text-align: center;
+      max-width: 92vw;
+    }
+    .notice-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* Desktop Enhancements — BIG Right-Side Showcase + Balanced Typography! */
+    @media (min-width: 820px) {
+      .container, .top-bar-inner, .header-inner { padding-left: 24px; padding-right: 24px; }
+      .hero { padding: 42px 0 54px; }
+      .hero-grid {
+        grid-template-columns: 0.88fr 1.12fr;
+        gap: 36px;
+        align-items: center;
+      }
+      .hero-media-col { order: 2; }
+      .hero-copy { order: 1; }
+      .hero h1 { font-size: 36px; line-height: 1.16; }
+      .hero-desc { font-size: 15px; }
+      .section { padding: 56px 0; }
+      .section-head h2 { font-size: 32px; }
+      .folder-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+      .bonus-grid { grid-template-columns: repeat(3, 1fr); gap: 18px; }
+      .preview-grid { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+      .steps-grid { grid-template-columns: repeat(3, 1fr); gap: 18px; }
+      .toast { left: 20px; right: auto; bottom: 96px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Sleek Top Urgency Bar -->
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <div class="top-bar-left">
+        <span class="pulse-dot"></span>
+        <span>4-Book Indian OPD Clinical Bundle • 90% OFF</span>
+      </div>
+      <span id="countdown-timer" class="timer-pill">14:59</span>
+    </div>
+  </div>
+
+  <!-- 2. Minimal Clean White Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <img src="images/logo.png" width="40" height="40" alt="Indian OPD Playbook" class="brand-logo" />
+        <div>
+          <div class="brand-name">Indian OPD Playbook</div>
+          <div class="brand-sub">4-Book Clickable PDF Library (321 Pages)</div>
+        </div>
+      </a>
+      <button type="button" data-checkout-btn class="btn-gold header-cta">Get Bundle — ₹99</button>
+    </div>
+  </header>
+
+  <!-- 3. Balanced Hero (Banner-First Mobile, Large Dominant Right Showcase Desktop) -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-media-col">
+        <div class="hero-media">
+          <img src="images/hero.png" alt="Indian OPD Prescribing Bundle — 4 Books, 321 Pages, ₹99 Only" />
+        </div>
+        <div class="hero-badges-strip">
+          <div class="hero-mini-stat">
+            <strong>4 PDFs • 321p</strong>
+            <span>Complete Study Stack</span>
+          </div>
+          <div class="hero-mini-stat">
+            <strong>2,523 Links</strong>
+            <span>3-Sec Tap Lookup</span>
+          </div>
+          <div class="hero-mini-stat">
+            <strong>100% Offline</strong>
+            <span>Phone, Tablet &amp; Print</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <span class="hero-tag">MBBS • BAMS • BHMS • INTERNS • JUNIOR DOCTORS</span>
+        <h1>Master Indian OPD Prescribing in <span>3 Seconds</span> on Your Phone</h1>
+        <p class="hero-desc">
+          Stop flipping 1,000-page textbooks during busy OPD or viva prep. Get <strong>Top 200 Essential Indian OPD Drugs</strong> with exact Indian brands, 1-0-1 Rx lines &amp; safety bars — plus <strong>3 Free Clinical Bonus PDFs</strong>.
+        </p>
+        <div class="price-box">
+          <div class="price-row">
+            <div class="price-left">
+              <span class="price-now">₹99</span>
+              <span class="price-old">₹999</span>
+            </div>
+            <span class="save-badge">SAVE 90% TODAY</span>
+          </div>
+          <button type="button" data-checkout-btn class="btn-gold hero-cta-btn">
+            Download All 4 Books + 3 Bonuses — ₹99 →
+          </button>
+          <div class="trust-row">
+            <span>✓ Instant PDF Delivery</span>
+            <span>✓ 100% Offline Ready</span>
+            <span>✓ Lifetime Access</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. What's Inside (Clean 8-Module Clinical Library Grid) -->
+  <section id="inside" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">What You Get</span>
+        <h2>Book 1 (222 Pages) • 200 Drugs + 5 Clinical Tools</h2>
+        <p>Zero fluff or foreign brands. Built strictly for everyday Indian OPD, casualty, ward rounds, and viva revision.</p>
+      </div>
+      <div class="folder-grid">
+        <div class="folder-card">
+          <div class="folder-icon">🧰</div>
+          <div class="folder-body">
+            <div class="folder-top">
+              <h3 class="folder-title">5 Daily Clinical Action Tools</h3>
+              <span class="folder-count">Pages 6–10</span>
+            </div>
+            <p class="folder-desc">NMC Rx writing rules, bedside dose/IV calculators, 12 Never-Combine DDIs, ER red-flag triage &amp; lab cutoffs.</p>
+          </div>
+        </div>
+        <div class="folder-card">
+          <div class="folder-icon">🌡️</div>
+          <div class="folder-body">
+            <div class="folder-top">
+              <h3 class="folder-title">Fever, Pain &amp; Antibiotics</h3>
+              <span class="folder-count">52 Drugs</span>
+            </div>
+            <p class="folder-desc">Dolo 650, Augmentin 625 Duo, Azithral, Taxim-O, Zerodol-SP, Doxycycline &amp; exact 1-0-1 Rx lines.</p>
+          </div>
+        </div>
+        <div class="folder-card">
+          <div class="folder-icon">🫁</div>
+          <div class="folder-body">
+            <div class="folder-top">
+              <h3 class="folder-title">Respiratory, ENT &amp; Allergy</h3>
+              <span class="folder-count">34 Drugs</span>
+            </div>
+            <p class="folder-desc">Montair-LC, Levolin, Budecort nebulization, Deriphyllin, antihistamines, nasal sprays &amp; cough syrups.</p>
+          </div>
+        </div>
+        <div class="folder-card">
+          <div class="folder-icon">🩺</div>
+          <div class="folder-body">
+            <div class="folder-top">
+              <h3 class="folder-title">GI, Liver &amp; Hydration OPD</h3>
+              <span class="folder-count">28 Drugs</span>
+            </div>
+            <p class="folder-desc">Pan-D, Rantac, Ondem, ORS + Zinc, Norflox-TZ, probiotic &amp; antispasmodic regimens.</p>
+          </div>
+        </div>
+        <div class="folder-card">
+          <div class="folder-icon">❤️</div>
+          <div class="folder-body">
+            <div class="folder-top">
+              <h3 class="folder-title">Cardio, BP &amp; Diabetes Care</h3>
+              <span class="folder-count">32 Drugs</span>
+            </div>
+            <p class="folder-desc">Telma, Amlong, Metoprolol XL, Ecosprin, Atorva, Glycomet, Glimepiride with renal &amp; hepatic guardrails.</p>
+          </div>
+        </div>
+        <div class="folder-card">
+          <div class="folder-icon">👶</div>
+          <div class="folder-body">
+            <div class="folder-top">
+              <h3 class="folder-title">Pediatrics, OBG &amp; Safety Strip</h3>
+              <span class="folder-count">26 Drugs</span>
+            </div>
+            <p class="folder-desc">Pregnancy category, CKD/eGFR adjustment, and liver caution displayed in a 1-second safety bar on every drug.</p>
+          </div>
+        </div>
+        <div class="folder-card">
+          <div class="folder-icon">🧴</div>
+          <div class="folder-body">
+            <div class="folder-top">
+              <h3 class="folder-title">Derm, Eye, Neuro &amp; Psych</h3>
+              <span class="folder-count">28 Drugs</span>
+            </div>
+            <p class="folder-desc">Antifungals, topical steroids, migraine, vertigo, neuropathy &amp; common Indian OPD dermatology protocols.</p>
+          </div>
+        </div>
+        <div class="folder-card">
+          <div class="folder-icon">⚡</div>
+          <div class="folder-body">
+            <div class="folder-top">
+              <h3 class="folder-title">36 Symptom-to-Drug Maps</h3>
+              <span class="folder-count">2,063 Links</span>
+            </div>
+            <p class="folder-desc">Tap any symptom in the clickable Master Index to jump straight to the exact drug monograph in 2 seconds.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 3 Free Clinical Bonuses (With Dedicated Showcase Banner!) -->
+  <section id="bonuses" class="section section-dark">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Included Free Today</span>
+        <h2>3 Free Clinical Bonus PDFs (Worth ₹500)</h2>
+        <p>Included automatically inside your ₹99 download — bringing your complete study bundle to 4 PDFs &amp; 321 clickable pages.</p>
+      </div>
+      <div class="bonus-banner">
+        <img src="images/bonuses.png" alt="3 Free Clinical Bonuses Included — 50 NMC Prescriptions, 25 Pediatric Syrup Charts, Lab ECG & X-Ray Guide" />
+      </div>
+      <div class="bonus-grid">
+        <div class="bonus-card">
+          <div class="bonus-meta">
+            <span class="bonus-tag">Bonus #1 • 53-Page PDF</span>
+            <span class="bonus-free">FREE</span>
+          </div>
+          <h3>50 Ready NMC Prescriptions</h3>
+          <p>Complete NMC-formatted Indian OPD prescriptions across 10 specialties (Dengue, Typhoid, Tonsillitis, UTI, GERD &amp; more) with counseling &amp; red flags.</p>
+        </div>
+        <div class="bonus-card">
+          <div class="bonus-meta">
+            <span class="bonus-tag">Bonus #2 • 30-Page PDF</span>
+            <span class="bonus-free">FREE</span>
+          </div>
+          <h3>25 Pediatric Syrup Weight Charts</h3>
+          <p>Zero mental math: exact single-dose syringe mL from 5 kg to 30 kg for 25 top Indian syrups (e.g., Calpol 250 at 12.5 kg = 4.0 mL) + 2 printable A4 wall charts.</p>
+        </div>
+        <div class="bonus-card">
+          <div class="bonus-meta">
+            <span class="bonus-tag">Bonus #3 • 16-Page PDF</span>
+            <span class="bonus-free">FREE</span>
+          </div>
+          <h3>Lab, ECG &amp; Chest X-Ray Guide</h3>
+          <p>9 Indian OPD lab panels, crisp vector ECG strips (Normal Sinus, Acute STEMI, Hyperkalemia), 5-step Chest X-Ray ABCDE &amp; adult/pediatric vitals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Real Inside Page Previews (Tap to Zoom!) -->
+  <section id="previews" class="section section-white">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">See Inside Before You Buy</span>
+        <h2>Actual Pages From Your 4-Book Bundle</h2>
+        <p>Tap any page below to zoom in and inspect the clean typography and clinical tables.</p>
+      </div>
+      <div class="preview-grid">
+        <div class="preview-card" data-zoom="images/preview_drugs.png">
+          <img src="images/preview_drugs.png" alt="Book 1 Drug Monograph — Dolo 650" loading="lazy" />
+          <div class="preview-cap">Book 1: 200 Drugs &amp; Safety Bar</div>
+        </div>
+        <div class="preview-card" data-zoom="images/preview_rx.png">
+          <img src="images/preview_rx.png" alt="Bonus 1 NMC Prescription — Dengue" loading="lazy" />
+          <div class="preview-cap">Bonus #1: 50 NMC Rx Slips</div>
+        </div>
+        <div class="preview-card" data-zoom="images/preview_syrup.png">
+          <img src="images/preview_syrup.png" alt="Bonus 2 Pediatric Syrup Chart — Calpol 250" loading="lazy" />
+          <div class="preview-cap">Bonus #2: 5–30 kg Syrup mL</div>
+        </div>
+        <div class="preview-card" data-zoom="images/preview_ecg.png">
+          <img src="images/preview_ecg.png" alt="Bonus 3 ECG & Lab Pocket Guide" loading="lazy" />
+          <div class="preview-cap">Bonus #3: Lab, ECG &amp; X-Ray</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Interactive Swipeable Syllabus Explorer -->
+  <section id="syllabus" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Interactive Preview</span>
+        <h2>Explore Specialties &amp; Clinical Tools</h2>
+        <p>Tap any tab below to see exact drugs, prescriptions, and tools included.</p>
+      </div>
+      <div class="tabs-bar" id="tabsBar"></div>
+      <div class="tab-panel" id="tabPanel"></div>
+    </div>
+  </section>
+
+  <!-- 8. 3 Simple Steps (How It Works) -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Instant 2-Minute Access</span>
+        <h2>How It Works</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <div>
+            <h3>Pay ₹99 Once</h3>
+            <p>Complete instant UPI, GPay, PhonePe, or Card checkout with zero recurring subscription fees.</p>
+          </div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <div>
+            <h3>Download All 4 PDFs</h3>
+            <p>Get immediate access on the confirmation screen plus a backup download copy delivered to your email.</p>
+          </div>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <div>
+            <h3>Use 100% Offline in OPD</h3>
+            <p>Tap any drug, symptom, or weight chart in Adobe, Drive, or Apple Books — even with zero hospital Wi-Fi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Clean FAQ Accordion + Final CTA -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Quick Answers</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list" id="faq-list">
+        <div class="faq-item open">
+          <button type="button" class="faq-q"><span>What exact files are included for ₹99?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a">You receive all 4 clickable PDFs (321 pages total): Main Playbook (222p, Top 200 Indian Drugs + 5 Clinical Tools), Bonus #1 (53p, 50 NMC Prescriptions), Bonus #2 (30p, 25 Pediatric Syrups 5–30 kg + 2 Wall Charts), and Bonus #3 (16p, Lab, ECG &amp; Chest X-Ray Pocket Guide).</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q"><span>Do all 2,523 clickable links work offline on Android &amp; iPhone?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a">Yes! Every internal index, symptom link, and back-to-top button works 100% offline in Google Drive PDF Viewer, Adobe Acrobat, Xodo, Samsung Notes, and Apple Books.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q"><span>Are Indian brand names and NMC Rx formats used?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a">Yes. Every monograph lists common Indian OPD brands (Dolo 650, Augmentin 625 Duo, Pan-D, Azithral, Calpol 250, etc.), Indian strengths, Schedule H/H1/OTC tags, and NMC-aligned prescription lines.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q"><span>Can I print the Pediatric Syrup Wall Charts?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a">Yes. All 4 PDFs are print-ready A4 files, including the 2 dedicated Pediatric Syrup Wall Charts on pages 29–30 of Bonus #2 for clinic desks.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q"><span>What if I have any download issue?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a">Email us at <strong>vathss@gmail.com</strong> with your payment receipt and we will promptly resend your complete 4-PDF bundle.</div>
+        </div>
+      </div>
+
+      <div class="final-cta">
+        <h2>Ready to Carry All 4 Indian OPD Guides in Your Pocket?</h2>
+        <p>Unlock all 321 clickable offline pages — Top 200 Drugs, 50 NMC Rx, 25 Pediatric Syrup Charts &amp; Lab/ECG/X-Ray Guide — for a one-time payment of ₹99.</p>
+        <button type="button" data-checkout-btn class="btn-gold final-cta-btn">Unlock Instant Access — ₹99 →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer & Educational Disclaimer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div style="color: #E2F2EE; font-weight: 600; margin-bottom: 8px;">
+        Indian OPD Prescribing Playbook (4-Book Bundle) • Support: <a href="mailto:vathss@gmail.com">vathss@gmail.com</a>
+      </div>
+      <div style="max-width: 820px; margin: 0 auto;">
+        <strong>Educational Reference Notice:</strong> This digital eBook bundle is created strictly as an educational clinical study reference for medical students (MBBS, BAMS, BHMS), interns, and registered healthcare practitioners. It does not sell or supply medicines and must not be used for self-medication. Clinical prescribing, dosing, and Schedule H/H1/X compliance remain the responsibility of a registered medical practitioner under NMC guidelines.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lightbox for PDF Previews -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+    <div class="lightbox-inner">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close">×</button>
+      <img id="lightbox-img" src="" alt="Full Page Preview" style="width:100%;" />
+    </div>
+  </div>
+
+  <!-- Social Proof Toast (Matches legal-drafts!) -->
+  <div id="social-proof-toast" class="toast hidden-toast">
+    <div id="toast-avatar" class="toast-avatar">AR</div>
+    <div class="toast-info">
+      <div id="toast-buyer" class="toast-buyer">Dr. Aditya R. (Pune)</div>
+      <div id="toast-meta" class="toast-meta">● Unlocked 4-Book OPD Bundle • 2m ago</div>
+    </div>
+    <button id="toast-close" type="button" class="toast-close" aria-label="Close">×</button>
+  </div>
+
+  <div id="notice-toast" class="notice-toast"></div>
+
+  <!-- Sticky Bottom CTA Bar -->
+  <div class="sticky-bottom">
+    <div class="sticky-bottom-inner">
+      <div>
+        <div class="sticky-price">
+          <span class="sticky-now">₹99</span>
+          <span class="sticky-old">₹999</span>
+        </div>
+        <div class="sticky-sub">4 Clinical PDFs • 321 Pages</div>
+      </div>
+      <button type="button" data-checkout-btn class="btn-gold sticky-btn">Buy Now — ₹99</button>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // PAYMENT PROCESSOR LINK — Replace with your SuperProfile URL when ready!
+    // =========================================================================
+    const SUPERPROFILE_CHECKOUT_URL = "";
+
+    const noticeEl = document.getElementById('notice-toast');
+    let noticeTimer;
+    function showNotice(msg) {
+      noticeEl.textContent = msg;
+      noticeEl.classList.add('show');
+      clearTimeout(noticeTimer);
+      noticeTimer = setTimeout(() => noticeEl.classList.remove('show'), 3600);
+    }
+
+    document.querySelectorAll('[data-checkout-btn]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (SUPERPROFILE_CHECKOUT_URL) {
+          window.open(SUPERPROFILE_CHECKOUT_URL, '_blank', 'noopener,noreferrer');
+        } else {
+          showNotice('SuperProfile checkout link will activate once connected!');
+        }
+      });
+    });
+
+    // Tap-to-Zoom Lightbox on Inside Page Previews
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lightbox-img');
+    document.querySelectorAll('[data-zoom]').forEach((card) => {
+      card.addEventListener('click', () => {
+        lbImg.src = card.getAttribute('data-zoom');
+        lb.classList.add('open');
+      });
+    });
+    document.getElementById('lightbox-close').addEventListener('click', () => lb.classList.remove('open'));
+    lb.addEventListener('click', (e) => { if (e.target === lb) lb.classList.remove('open'); });
+
+    // Interactive Specialty Tabs
+    const TABS = [
+      { label: '5 Clinical Tools', title: 'Daily Indian OPD Clinical Action Toolkit (Pages 6–10)', desc: 'Built right into Book 1 for instant bedside verification.', items: ['NMC Rx Format & Abbreviations', 'Bedside Pediatric & IV Calculators', '12 Never-Combine OPD DDIs', 'OPD Red-Flag ER Triage Matrix', 'OPD Lab Ranges & Cutoffs'] },
+      { label: 'Fever & Infection', title: 'Fever, Pain & Everyday Indian Antibiotics', desc: 'High-yield antipyretics, analgesics, and empirical OPD regimens.', items: ['Dolo 650 / Paracetamol', 'Augmentin 625 Duo', 'Azithral 500', 'Taxim-O / Cefixime', 'Zerodol-SP', 'Doxycycline', 'Ofloxacin + Ornidazole', 'Dengue & Typhoid Rx'] },
+      { label: 'GI & Respiratory', title: 'Gastroenterology, ENT & Respiratory OPD', desc: 'PPIs, antiemetics, nebulization, and upper respiratory care.', items: ['Pan-D / Pantoprazole', 'Ondem / Ondansetron', 'ORS & Zinc Regimens', 'Montair-LC', 'Levolin & Budecort', 'Deriphyllin', 'GERD & AGE Slips', 'Acute Tonsillitis Rx'] },
+      { label: 'Cardio & Diabetes', title: 'Hypertension, Diabetes & Chronic OPD', desc: 'Core chronic drugs with renal, hepatic & monitoring guardrails.', items: ['Telma / Telmisartan', 'Amlong / Amlodipine', 'Metoprolol XL', 'Ecosprin & Atorva', 'Glycomet / Metformin', 'Glimepiride', 'HbA1c & BP Targets', 'Acute STEMI ECG'] },
+      { label: 'Pediatrics (5–30 kg)', title: '25 Pediatric Syrups — Exact Syringe mL Charts', desc: 'Zero mental math across 9 weights (5 kg to 30 kg) + 2 wall charts.', items: ['Calpol 250 (12.5 kg = 4.0 mL)', 'Meftal-P Suspension', 'Augmentin Duo Syrup', 'Azithral Liquid', 'Taxim-O Dry Syrup', 'Ondem Syrup', 'Montair-LC Kid', '2 Printable A4 Wall Charts'] },
+      { label: 'Lab, ECG & X-Ray', title: 'Bonus #3 — Rapid Diagnostics Pocket Guide', desc: 'Interpret everyday OPD lab reports, ECG strips & chest X-rays.', items: ['CBC & Dengue Platelets', 'LFT & KFT / eGFR', 'Lipid & Thyroid Panels', 'Normal Sinus vs STEMI ECG', 'Hyperkalemia Peaked-T', '5-Step Chest X-Ray ABCDE', 'Adult & Pediatric Vitals'] }
+    ];
+    const tabsBar = document.getElementById('tabsBar');
+    const tabPanel = document.getElementById('tabPanel');
+    function renderTab(idx) {
+      document.querySelectorAll('.tab-btn').forEach((b, i) => b.classList.toggle('active', i === idx));
+      const t = TABS[idx];
+      tabPanel.innerHTML = `<h3>${t.title}</h3><p>${t.desc}</p><div class="chip-grid">${t.items.map((x) => `<span class="chip">${x}</span>`).join('')}</div>`;
+    }
+    TABS.forEach((t, i) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'tab-btn' + (i === 0 ? ' active' : '');
+      btn.textContent = t.label;
+      btn.addEventListener('click', () => renderTab(i));
+      tabsBar.appendChild(btn);
+    });
+    renderTab(0);
+
+    // FAQ Accordion
+    document.querySelectorAll('.faq-q').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const wasOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach((el) => el.classList.remove('open'));
+        if (!wasOpen) item.classList.add('open');
+      });
+    });
+
+    // 15-Minute Countdown Timer
+    let remaining = 14 * 60 + 59;
+    const timerEl = document.getElementById('countdown-timer');
+    setInterval(() => {
+      if (remaining > 0) remaining--;
+      else remaining = 14 * 60 + 59;
+      const m = String(Math.floor(remaining / 60)).padStart(2, '0');
+      const s = String(remaining % 60).padStart(2, '0');
+      if (timerEl) timerEl.textContent = m + ':' + s;
+    }, 1000);
+
+    // Recent Purchase Social-Proof Toast
+    const buyers = [
+      { init: 'AR', name: 'Dr. Aditya R. (Pune)', time: '2m ago' },
+      { init: 'SM', name: 'Sneha M., MBBS Intern (Bengaluru)', time: '4m ago' },
+      { init: 'KV', name: 'Dr. Karthik V. (Chennai)', time: '6m ago' },
+      { init: 'NP', name: 'Neha P., BAMS Intern (Nagpur)', time: '9m ago' },
+      { init: 'RS', name: 'Rohan S., Final Year (Jaipur)', time: '12m ago' },
+      { init: 'DM', name: 'Dr. Divya M. (Hyderabad)', time: '15m ago' },
+      { init: 'AK', name: 'Arjun K., BHMS Intern (Kochi)', time: '19m ago' }
+    ];
+    let bIdx = 0;
+    let dismissed = false;
+    const toastEl = document.getElementById('social-proof-toast');
+    const avatarEl = document.getElementById('toast-avatar');
+    const buyerEl = document.getElementById('toast-buyer');
+    const metaEl = document.getElementById('toast-meta');
+    document.getElementById('toast-close').addEventListener('click', () => {
+      dismissed = true;
+      toastEl.classList.add('hidden-toast');
+    });
+    function showNextToast() {
+      if (dismissed || !toastEl) return;
+      const b = buyers[bIdx % buyers.length];
+      bIdx++;
+      avatarEl.textContent = b.init;
+      buyerEl.textContent = b.name;
+      metaEl.textContent = '● Unlocked 4-Book OPD Bundle • ' + b.time;
+      toastEl.classList.remove('hidden-toast');
+      setTimeout(() => { if (!dismissed) toastEl.classList.add('hidden-toast'); }, 4200);
+    }
+    setTimeout(() => {
+      showNextToast();
+      setInterval(showNextToast, 9500);
+    }, 3000);
+  </script>
+</body>
+</html>
